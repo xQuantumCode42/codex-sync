@@ -1,0 +1,4 @@
+.poc/
+__pycache__/
+*.pyc
+*.snapshot.json
